@@ -44,6 +44,19 @@ The final evaluation compares the baseline model with the proposed adaptive fram
 | FPR | 0.000251 | 0.000367 |
 
 The adaptive framework achieves higher recall and F1-score, with a small reduction in precision.
+### Result Visualizations
+
+**Performance Comparison**
+
+![Performance Comparison](figures/delayed_performance.png)
+
+**False Positive Rate Comparison**
+
+![FPR Comparison](figures/delayed_fpr_comparison.png)
+
+**Adaptive Threshold Changes**
+
+![Threshold Adaptation](figures/delayed_threshold_changes.png)
 
 ## 5. Dataset and Reproducibility
 
